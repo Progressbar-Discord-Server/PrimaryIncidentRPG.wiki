@@ -1,3 +1,7 @@
 # Welcome to the PrimaryIncidentRPG wiki! 
 
-Please refer to the sidebar to access the the other pages of the wiki.
+**Thank you for checking out the source code for the "Primary Incident RPG"!** 
+
+This is the documentation that goes along with the source code to explain how to add things and also why i did some things the way that i did!
+
+Refer to the side bar for the rest of the pages.
