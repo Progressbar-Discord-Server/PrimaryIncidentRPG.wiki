@@ -6,12 +6,12 @@ One of the most important part of an RPG is the dialog system. It's one of the o
 - [Text Formatting Guide (https://www.jujuadams.com/Scribble/#/latest/text-formatting)](https://www.jujuadams.com/Scribble/#/latest/text-formatting)
 
 ## Dialogue types
-There are 2 main types of dialog in the game:
+There are 2 main types of dialogue in the game:
 - `DIAG_TYPE_TEXT` - shows text
-- `DIAG_TYPE_CODE` - executes code and them jumos to next dialog option
+- `DIAG_TYPE_CODE` - executes code and them jumps to next dialogue option
 - `DIAG_TYPE_CHOICE` - Shows a choice menu with 2 options
 
-Each dialog type has a different format as well:
+Each dialogue type has a different format as well:
 
 `DIAG_TYPE_TEXT`
 ```
@@ -40,7 +40,7 @@ Each dialog type has a different format as well:
 [DIAG_TYPE_CHOICE, "Whatcha wanna do?", DIAG_CHAR_PLACEHOLDER, DIAG_FACE_ANNOYED, 0.5, "Fight", 8, "Flee", 9]
 ```
 
-## Dialog Characters
+## Dialogue Characters
 
 The game comes with 7 built in macros for characters. Macros are used as it is easier to remember than just the IDs.
 ```
@@ -56,7 +56,7 @@ The game comes with 7 built in macros for characters. Macros are used as it is e
 
 Note: `DIAG_CHAR_INFO` shoes a special text box with no name plate or portrait.
 
-## Dialog Expressions
+## Dialogue Expressions
 
 The game comes with 7 built in macros for expressions. Macros are used as it is easier to remember than just the IDs.
 ```
